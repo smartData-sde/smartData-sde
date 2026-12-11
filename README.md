@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Software developer </h1>
+<h1 align="center">👋 Hi, I'm Software Engineer </h1>
 
 <h3 align="center"> Frontend Engineer| GenAI Developer | Backend Engineer </h3>
 
@@ -14,7 +14,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a Software Analyst interested in building scalable backend systems, modern web applications, and AI-powered solutions.
+I'm a Software Engineer interested in building scalable backend systems, modern web applications, and AI-powered solutions.
 
 I enjoy solving real-world engineering problems, understanding system architecture, optimizing application performance, and integrating Generative AI into production workflows.
 
